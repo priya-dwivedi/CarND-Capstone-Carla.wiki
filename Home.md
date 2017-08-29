@@ -17,7 +17,10 @@ Welcome to the CarND-Capstone wiki!
 * Decide dates for next check -ins
 
 ## Project Key Tasks
-
+1. Work on waypoint updater
+2. Work on Traffic Light detector
+3. Work on DBW (drive by wire) controller
+4. Keep track of safety, documentation, testing and act as project manager 
 
 
 ## Suggested Order of Project Development
